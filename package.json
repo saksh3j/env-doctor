@@ -1,5 +1,5 @@
 {
-  "name": "env-doctor",
+  "name": "env-scanner",
   "version": "1.0.0",
   "description": "CLI and TypeScript library for validating environment variables used in a project.",
   "license": "MIT",
@@ -8,7 +8,7 @@
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "bin": {
-    "env-doctor": "./dist/cli.js"
+    "env-scanner": "./dist/cli.js"
   },
   "exports": {
     ".": {
